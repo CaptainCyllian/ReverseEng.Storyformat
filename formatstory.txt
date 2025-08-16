@@ -1,0 +1,11 @@
+#title: My First Story
+#aspect: vertical      # vertical or horizontal
+#theme: dark           # dark or light
+#background: bg_2023-08-18-02-25-31   # use app built-in (bg_...) or custom file like my_bg.jpg
+
+#character: Alice | left  | #E9E9EB | #000000 | alice.jpg
+#character: Bob   | right | #1F8AF7 | #FFFFFF | bob.jpg
+
+Alice: Hey Bob, how’s it going?
+Bob: Pretty good! Just trying out this story builder.
+Alice: Nice, looks like it works!

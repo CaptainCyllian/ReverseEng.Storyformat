@@ -1,0 +1,96 @@
+#title: Long Journey Test
+#aspect: vertical
+#theme: dark
+#background: bg_mountains.jpg
+
+#character: Alice | left  | #E9E9EB | #000000 | alice.jpg
+#character: Bob   | right | #1F8AF7 | #FFFFFF | bob.jpg
+#character: Clara | left  | #FF90BB | #FFFFFF | clara.jpg
+
+Alice: This is the beginning of a very long story.
+Bob: Don’t exaggerate, Alice. How long can it really be?
+Clara: Long enough that you’ll get tired of reading, Bob.
+Alice: We’ll see. Anyway, where are we headed?
+Bob: Toward the mountains. The air is crisp up there.
+Clara: And dangerous too. Don’t forget the cliffs.
+Alice: I’m not afraid of a little danger.
+Bob: Famous last words.
+Clara: Can you both stop bickering?
+Alice: Sorry. Let’s keep walking.
+
+Bob: The trail looks endless.
+Clara: That’s because you keep staring at your feet.
+Alice: Look up, Bob. The view is amazing!
+Bob: Fine, fine… okay, that is beautiful.
+Clara: I told you!
+Alice: See? You just have to pay attention.
+Bob: My boots are already dusty.
+Clara: That’s part of the adventure.
+Alice: Don’t complain. It’s only been an hour.
+Bob: ONLY an hour?
+
+Clara: Stop whining. Let’s rest for a minute.
+Alice: Good idea. I’ll take some water.
+Bob: Same. My throat is dry.
+Clara: You didn’t bring enough, did you?
+Bob: …maybe not.
+Alice: Typical.
+Clara: Here, share mine.
+Bob: Thanks, Clara.
+
+Alice: Alright, break’s over.
+Bob: You’re relentless, Alice.
+Clara: She just wants to reach the summit before dark.
+Bob: That’s impossible, you know.
+Alice: Not if we hurry!
+Clara: She’s hopelessly optimistic.
+Bob: And I’m hopelessly tired.
+Alice: Too bad. Let’s keep moving.
+
+Bob: How many steps have we climbed now?
+Clara: At least a thousand.
+Alice: More like five hundred.
+Bob: My legs say ten thousand.
+Clara: Drama king.
+Alice: He does this every time.
+Bob: Hey, I’m just honest!
+
+Clara: Wait… did you hear that?
+Alice: What was it?
+Bob: Sounded like rocks falling.
+Clara: Above us!
+Alice: Watch out!
+Bob: That was close.
+Clara: Landslides are no joke here.
+Alice: We need to be careful.
+
+Bob: My heart is racing.
+Clara: Relax, it’s over.
+Alice: Barely. That could’ve crushed us.
+Bob: Let’s keep moving, but slower.
+Clara: Agreed.
+
+Alice: The sun is setting.
+Bob: Already?
+Clara: We’ll have to camp soon.
+Alice: I packed a tent.
+Bob: For all of us?
+Alice: It’s big enough… I think.
+Clara: Wonderful. Cozy night ahead.
+
+Bob: I’m starving.
+Clara: Did you at least bring food?
+Bob: Of course. Bread and dried meat.
+Alice: Classic Bob.
+Clara: At least it’s something.
+Alice: Better than nothing, right?
+Bob: You’ll thank me later.
+
+Clara: The fire looks good.
+Alice: Warm and bright.
+Bob: Finally, some comfort.
+Clara: Tomorrow we climb higher.
+Alice: And face whatever comes next.
+Bob: As long as it’s not another landslide.
+Clara: No promises.
+Alice: We’ll face it together.
