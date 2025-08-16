@@ -1,0 +1,11 @@
+2025-08-16 06:31:31,347 - INFO - Loaded spec: C:/Users/ffima/Downloads/Pyromancer_Deku_Quirk_Discovery_Clean.txt
+2025-08-16 06:31:37,315 - INFO - Assets folder: C:/Users/ffima/Documents/Automation/Assets
+2025-08-16 06:31:50,425 - INFO - Building: C:/Users/ffima/Documents/StoryOutput/test.story
+2025-08-16 06:31:50,425 - INFO - Assets dir: C:/Users/ffima/Documents/Automation/Assets
+2025-08-16 06:31:50,425 - WARNING - [warn] Missing avatar: C:/Users/ffima/Documents/Automation/Assets\deku.jpg
+2025-08-16 06:31:50,426 - WARNING - [warn] Missing avatar: C:/Users/ffima/Documents/Automation/Assets\doctor.jpg
+2025-08-16 06:31:50,426 - WARNING - [warn] Missing avatar: // arc.jpg
+2025-08-16 06:31:50,432 - INFO - Done.
+2025-08-16 06:33:00,357 - INFO - Cleared UI log (log.txt persisted).
+2025-08-16 06:39:24,956 - INFO - Loaded spec: C:/Users/ffima/Downloads/Pyromancer_Deku_Runtime_GIANT.txt
+2025-08-16 06:39:40,894 - INFO - Loaded spec: C:/Users/ffima/Downloads/Pyromancer_Deku_Quirk_Discovery_Clean.txt
