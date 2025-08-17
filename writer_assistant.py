@@ -2,7 +2,7 @@
 # Writer Assistant — characters with colors + colored export
 # - Character list with quick cycling
 # - Ctrl/⌘ + Scroll or hold '1' + Scroll to change active speaker
-# - 1..9 selects character directly
+# - 1..X selects character directly
 # - Enter inserts "Speaker: " automatically
 # - Import characters from #character: lines (keeps side/bubble/font/avatar)
 # - Edit character metadata (side, bubble color, font color, avatar)
@@ -41,7 +41,7 @@ class Project:
     active_index: int = 0
     text: str = ""  # editor holds content
 
-# Regex to match the character lines exactly as requested
+# Regex to match the character lines exactly as requested by client 
 CHAR_RE = re.compile(
     r"^\s*#character:\s*(?P<name>[^|#]+?)\s*\|\s*(?P<side>left|right)\s*\|\s*"
     r"(?P<bg>#[0-9A-Fa-f]{3,6})\s*\|\s*(?P<fg>#[0-9A-Fa-f]{3,6})\s*\|\s*(?P<img>\S+)\s*$",
